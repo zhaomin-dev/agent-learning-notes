@@ -1,0 +1,120 @@
+# ==============================================
+# 🔥 1. 环境变量 / 密钥 / 配置文件（绝对不能提交）
+# ==============================================
+.env
+.env.local
+.env.dev
+.env.prod
+.env.production
+.env.secure
+config.json
+config.yaml
+config.yml
+secrets.yaml
+secrets.yml
+credentials.json
+credentials.yml
+
+# ==============================================
+# 🔥 2. AI 模型 / 大模型文件（体积巨大，不上传 Git）
+# ==============================================
+*.bin
+*.gguf
+*.pt
+*.pth
+*.h5
+*.keras
+*.model
+*.onnx
+*.pkl
+*.pickle
+*.ckpt
+*.safetensors
+*.zip
+*.tar.gz
+model/
+models/
+weights/
+checkpoints/
+pretrained/
+llm/
+embedding/
+
+# ==============================================
+# 🔥 3. Python 虚拟环境
+# ==============================================
+venv/
+.venv/
+env/
+.env/
+venv*/
+ENV/
+virtualenv/
+pip-wheel-metadata/
+
+# ==============================================
+# 🔥 4. Python 自动生成的缓存 / 编译文件
+# ==============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+*.pyo
+*.pyd
+*.egg
+*.eggs/
+
+# ==============================================
+# 🔥 5. Python 打包构建目录
+# ==============================================
+build/
+dist/
+develop-eggs/
+*.egg-info/
+*.egg
+.installed.cfg
+lib/
+lib64/
+
+# ==============================================
+# 🔥 6. 日志 / 临时数据 / 缓存
+# ==============================================
+logs/
+log/
+*.log
+*.tmp
+*.temp
+temp/
+tmp/
+cache/
+CACHE/
+output/
+out/
+run/
+runs/
+
+# ==============================================
+# 🔥 7. IDE / 编辑器自动生成文件
+# ==============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.DS_Store
+*.user
+*.bak
+*.orig
+*.rej
+
+# ==============================================
+# 🔥 8. 系统垃圾文件
+# ==============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
